@@ -70,7 +70,6 @@ for (let i = 0; i < buttonValues.length; i++) {
                     {
                     display.value = numA + numB;
                     }
-                    clearAll();
                 }
             }
             else 
@@ -139,3 +138,4 @@ for (let i = 0; i < buttonValues.length; i++) {
 
 
  
+
